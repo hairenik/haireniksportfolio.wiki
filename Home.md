@@ -10,7 +10,7 @@ Access the technical documents I have designed and created using markup language
 
 #### [API Documentation](API-Documentation)
 
-#### [UX Writing](UX-Writing)
+#### [UX Writing](wiki/UX-Writing)
 
 #### [YouTube tutorial](Youtube-Tutorial)
 
