@@ -1,10 +1,16 @@
-## What can I find here?
+## I. About me
+
+
+## II. What can I find here?
 Access the writing samples I have designed and created to broadcast my technical writing abilities. 
 
-### Quick Start Guide 
+#### Quick Start Guide 
 
-### Task-oriented guide
+#### Task-oriented guide
 
-### On-screen Instruction for Users
+#### On-screen Instruction for Users
 
-### API Documentation
+#### API Documentation
+
+## III. Contact me
+[Via e-mail](mailto:nikiaramayo@hotmail.com)
