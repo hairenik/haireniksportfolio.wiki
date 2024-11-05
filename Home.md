@@ -15,7 +15,7 @@ Access the technical documents I have designed and created using markup language
 #### [YouTube tutorial](Youtube-Tutorial)
 <div align="left">
       <a href="https://www.youtube.com/watch?v=EaDJZMH2gc8&t=1s">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/EaDJZMH2gc8&t/0.jpg" style="width:100%;">
       </a>
 </div>
 
