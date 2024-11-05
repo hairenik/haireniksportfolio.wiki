@@ -2,7 +2,7 @@
 
 
 ## II. See my writing samples
-Access the technical documents I have designed and created using markup language and GitHub. Please note that I have mostly worked under NDAs for government agencies and law firms, so I cannot share big part of my work.
+Access the technical documents I have designed and created using markup language and GitHub. Please note that I have mostly worked under NDAs for government agencies and law firms, so I cannot share a big part of my work.
 
 #### [Quick Start Guide](####Quick-Start-Guide)
 
