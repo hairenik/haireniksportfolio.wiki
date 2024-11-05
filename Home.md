@@ -1,4 +1,4 @@
-## I. About me
+## I. About me 
 
 
 ## II. See my writing samples
@@ -11,6 +11,15 @@ Access the technical documents I have designed and created using markup language
 #### [API Documentation](API-Documentation)
 
 #### [UX Writing](UX-Writing)
+
+#### [YouTube tutorial](Youtube-Tutorial)
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=EaDJZMH2gc8&t=1s">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
 
 ## III. Contact me
 [Via e-mail](mailto:nikiaramayo@hotmail.com)
