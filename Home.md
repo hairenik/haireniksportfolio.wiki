@@ -1,8 +1,8 @@
 ## I. About me
 
 
-## II. What can I find here?
-Access the writing samples I have designed and created to broadcast my technical writing abilities. 
+## II. See my writing samples
+Access the technical documents I have designed and created using markup language and GitHub. Please note I have mostly worked under NDAs for government agencies and law firms, thus cannot present most of my work.
 
 #### Quick Start Guide 
 
